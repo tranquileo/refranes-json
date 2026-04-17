@@ -1,0 +1,12 @@
+{
+  "routes": [
+    {
+      "src": "/refranes\\.json",
+      "dest": "/refranes.json",
+      "headers": {
+        "Access-Control-Allow-Origin": "*",
+        "Cache-Control": "s-maxage=3600, stale-while-revalidate"
+      }
+    }
+  ]
+}
